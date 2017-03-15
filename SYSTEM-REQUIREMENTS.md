@@ -22,22 +22,39 @@ Mahara requires PHP version 5.4 or later. The "magic_quotes" and "register_globa
 _**The following PHP extensions are also required:**_
 
 curl
+
 gd (including Freetype support)
+
 json
+
 ldap
+
 libxml
+
 mbstring
+
 mcrypt
+
 mime_magic; or fileinfo
+
 pgsql; or mysqli; or mysql
+
 session
+
 SimpleXML
+
 bz2 (optional)
+
 imagick (optional)
+
 openssl and xmlrpc (optional; for networking support)
+
 memcache (optional; for SAML auth plugin)
+
 zlib (optional)
+
 adodb (optional; improves performance)
+
 enchant or pspell (optional; for TinyMCE spellcheck button)
 
 **Web Browser**
@@ -49,9 +66,15 @@ You can still use Mahara on older browsers, but may not have all functionality a
 For Mahara 17.04, the supported browser versions are: // TODO: Review list of browsers closer to the release date.
 
 Firefox - 48.0
+
 Chrome - 51.0
+
 Safari - 9.1
+
 Opera - 39.0
+
 IE - 11 and Edge
+
 Safari for iOS
+
 Chrome for Android
